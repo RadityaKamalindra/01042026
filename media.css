@@ -1,0 +1,40 @@
+/*HP Media Query*/
+@media only screen and (min-width: 480px) {
+    h1{
+        font-size: xx-small;
+        background-color: #cfcfcf7e;
+    }
+    p{
+        font-size: small;
+        background-color: #cfcfcf7e;
+    }
+}
+
+/*Tablet Media Query*/
+@media only screen and (min-width: 768px) {
+    h1{
+        font-size: medium;
+        background-color: rgba(185, 185, 185, 0.765);
+    }
+    p{ 
+        font-size: medium;
+        background-color: rgba(185, 185, 185, 0.765);
+    }
+}
+
+/*Desktop Media Query*/
+@media only screen and (min-width: 1200px) {
+    h1{
+        font-size: xx-large;
+        background-color: #b3b3b3;
+    }
+    p{
+        font-size: large;
+        background-color: #b3b3b3;
+    }
+}
+
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+        
+}
